@@ -43,7 +43,7 @@ import static se.digg.wallet.account.application.controller.util.ProblemDetailAs
     properties = {
         "spring.liquibase.enabled=false"
     })
-public class AccountApiSecurityEnvelopeComponentTest {
+public class AccountApiSecurityEnvelopeComponentIT {
 
   private static final String VALIDATION_FAILURE = "/problem-details/field-validation-failure";
   private static final String TRANSACTION_ID = "a7240655-a568-41c8-8059-7b18859d5d88";

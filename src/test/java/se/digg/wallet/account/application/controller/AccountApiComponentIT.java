@@ -44,7 +44,7 @@ import static se.digg.wallet.account.application.controller.util.ProblemDetailAs
     properties = {
         "spring.liquibase.enabled=false"
     })
-public class AccountApiComponentTest {
+public class AccountApiComponentIT {
 
   private static final String VALIDATION_FAILURE = "/problem-details/field-validation-failure";
   private static final String ALREADY_EXISTS = "/problem-details/resource-already-exists";

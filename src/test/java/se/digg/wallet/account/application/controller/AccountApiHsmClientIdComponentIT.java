@@ -42,7 +42,7 @@ import static se.digg.wallet.account.application.controller.util.ProblemDetailAs
     properties = {
         "spring.liquibase.enabled=false"
     })
-public class AccountApiHsmClientIdComponentTest {
+public class AccountApiHsmClientIdComponentIT {
 
   private static final String VALIDATION_FAILURE = "/problem-details/field-validation-failure";
   private static final String HSM_CLIENT_ID = "05839bd0-e05a-41eb-9e8f-46a32f540442";

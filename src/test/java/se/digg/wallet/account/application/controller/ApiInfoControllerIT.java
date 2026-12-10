@@ -25,7 +25,7 @@ import se.digg.wallet.account.infrastructure.SharedPostgresContainer;
     properties = {
         "spring.liquibase.enabled=false"
     })
-public class ApiInfoControllerTest {
+public class ApiInfoControllerIT {
 
   @Container
   @ServiceConnection

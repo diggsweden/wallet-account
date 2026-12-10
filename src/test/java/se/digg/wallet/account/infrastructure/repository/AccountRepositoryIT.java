@@ -39,7 +39,7 @@ import se.digg.wallet.account.infrastructure.model.AccountEntity;
 
 @DataJpaTest
 @Testcontainers
-class AccountRepositoryTest {
+class AccountRepositoryIT {
 
   @Container
   @ServiceConnection

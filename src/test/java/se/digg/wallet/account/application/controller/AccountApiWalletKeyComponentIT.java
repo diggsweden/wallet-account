@@ -34,7 +34,7 @@ import static se.digg.wallet.account.application.controller.util.ProblemDetailAs
     properties = {
         "spring.liquibase.enabled=false"
     })
-public class AccountApiWalletKeyComponentTest {
+public class AccountApiWalletKeyComponentIT {
 
   private static final String VALIDATION_FAILURE = "/problem-details/field-validation-failure";
   private static final UUID ACCOUNT_ID = UUID.fromString("61128b3c-ef55-4410-8dff-d8e8bf0cb9a7");

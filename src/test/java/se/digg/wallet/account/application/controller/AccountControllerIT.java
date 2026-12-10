@@ -34,7 +34,7 @@ import se.digg.wallet.account.infrastructure.repository.AccountRepository;
 @Testcontainers
 @Transactional // Rollback happens automatically after each test
 @AutoConfigureRestTestClient
-class AccountControllertItTest {
+class AccountControllerIT {
 
   private static final String TRANSACTION_ID = "a7240655-a568-41c8-8059-7b18859d5d88";
 
